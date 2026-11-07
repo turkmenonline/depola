@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Depola temalı simge (monochrome): depo cephesi + graffiti indirme oku, tek renk -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="55"
+        android:scaleX="0.76"
+        android:scaleY="0.76"
+        android:translateY="-1">
+        <!-- Çatı -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M25,26 H83 A3,3 0 0 1 86,29 V31 A3,3 0 0 1 83,34 H25 A3,3 0 0 1 22,31 V29 A3,3 0 0 1 25,26 Z" />
+        <!-- Kolonlar ve üstte iki kepenk panosu -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M25,34 H30 V84 H25 Z M78,34 H83 V84 H78 Z M30,36 H78 V40.6 H30 Z M30,42 H78 V46.6 H30 Z" />
+
+        <!-- Graffiti ok ve tepsi -->
+        <group
+            android:pivotX="54"
+            android:pivotY="62"
+            android:rotation="-5">
+            <path
+                android:strokeColor="#FFFFFFFF"
+                android:strokeWidth="7"
+                android:strokeLineCap="round"
+                android:strokeLineJoin="round"
+                android:pathData="M54,50 V66 M43.5,58.5 L54,69 L64.5,58.5" />
+            <path
+                android:strokeColor="#FFFFFFFF"
+                android:strokeWidth="6"
+                android:strokeLineCap="round"
+                android:pathData="M42,76 H66" />
+        </group>
+
+        <!-- Damlalar -->
+        <path
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="2.4"
+            android:strokeLineCap="round"
+            android:pathData="M46,78 V82 M56,77.5 V82.5 M64,76.5 V80" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M46,83 m-1.7,0 a1.7,1.7 0 1,0 3.4,0 a1.7,1.7 0 1,0 -3.4,0 M56,83.8 m-1.7,0 a1.7,1.7 0 1,0 3.4,0 a1.7,1.7 0 1,0 -3.4,0 M64,81 m-1.7,0 a1.7,1.7 0 1,0 3.4,0 a1.7,1.7 0 1,0 -3.4,0" />
+    </group>
+</vector>

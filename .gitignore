@@ -1,0 +1,16 @@
+# Gradle / Android
+.gradle/
+build/
+*/build/
+.kotlin/
+.idea/
+*.iml
+local.properties
+captures/
+.cxx/
+# İmza anahtarları ve yerel ayarlar repoya girmez
+*.keystore
+*.jks
+# Derleme çıktıları
+*.apk
+*.aab

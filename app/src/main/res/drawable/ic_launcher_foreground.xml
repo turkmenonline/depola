@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Depola uygulama simgesi: depo cephesi, kepenk üzerinde sprey boyayla çizilmiş indirme oku -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="55"
+        android:scaleX="0.76"
+        android:scaleY="0.76"
+        android:translateY="-1">
+        <!-- Çatı -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M25,26 H83 A3,3 0 0 1 86,29 V31 A3,3 0 0 1 83,34 H25 A3,3 0 0 1 22,31 V29 A3,3 0 0 1 25,26 Z" />
+        <!-- Kolonlar -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M25,34 H30 V84 H25 Z M78,34 H83 V84 H78 Z" />
+        <!-- Kepenk arkası -->
+        <path
+            android:fillColor="#FF0B5FD9"
+            android:pathData="M30,34 H78 V84 H30 Z" />
+        <!-- Kepenk panoları -->
+        <path
+            android:fillColor="#FFEAF3FF"
+            android:pathData="M30,36 H78 V40.6 H30 Z M30,42 H78 V46.6 H30 Z M30,48 H78 V52.6 H30 Z M30,54 H78 V58.6 H30 Z M30,60 H78 V64.6 H30 Z M30,66 H78 V70.6 H30 Z M30,72 H78 V76.6 H30 Z" />
+        <!-- Alt ray ve kulp -->
+        <path
+            android:fillColor="#FFBFD9FF"
+            android:pathData="M30,78 H78 V84 H30 Z" />
+        <path
+            android:fillColor="#FF0B5FD9"
+            android:pathData="M50,80.2 H58 V81.8 H50 Z" />
+
+        <!-- Graffiti: hafif eğik sprey ok ve tepsi -->
+        <group
+            android:pivotX="54"
+            android:pivotY="62"
+            android:rotation="-5">
+            <!-- Koyu kontur -->
+            <path
+                android:strokeColor="#FF0A3FA8"
+                android:strokeWidth="11"
+                android:strokeLineCap="round"
+                android:strokeLineJoin="round"
+                android:pathData="M54,48 V66 M43.5,58.5 L54,69 L64.5,58.5" />
+            <path
+                android:strokeColor="#FF0A3FA8"
+                android:strokeWidth="10"
+                android:strokeLineCap="round"
+                android:pathData="M42,76 H66" />
+            <!-- Amber boya -->
+            <path
+                android:strokeColor="#FFFFC83D"
+                android:strokeWidth="7"
+                android:strokeLineCap="round"
+                android:strokeLineJoin="round"
+                android:pathData="M54,48 V66 M43.5,58.5 L54,69 L64.5,58.5" />
+            <path
+                android:strokeColor="#FFFFC83D"
+                android:strokeWidth="6"
+                android:strokeLineCap="round"
+                android:pathData="M42,76 H66" />
+        </group>
+
+        <!-- Akan boya damlaları -->
+        <path
+            android:strokeColor="#FFFFC83D"
+            android:strokeWidth="2.4"
+            android:strokeLineCap="round"
+            android:pathData="M46,78 V82 M56,77.5 V82.5 M64,76.5 V80" />
+        <path
+            android:fillColor="#FFFFC83D"
+            android:pathData="M46,83 m-1.7,0 a1.7,1.7 0 1,0 3.4,0 a1.7,1.7 0 1,0 -3.4,0 M56,83.8 m-1.7,0 a1.7,1.7 0 1,0 3.4,0 a1.7,1.7 0 1,0 -3.4,0 M64,81 m-1.7,0 a1.7,1.7 0 1,0 3.4,0 a1.7,1.7 0 1,0 -3.4,0" />
+
+        <!-- Sprey zerrecikleri -->
+        <path
+            android:fillColor="#FFFFC83D"
+            android:pathData="M37,52 m-1.1,0 a1.1,1.1 0 1,0 2.2,0 a1.1,1.1 0 1,0 -2.2,0 M71,50 m-1.1,0 a1.1,1.1 0 1,0 2.2,0 a1.1,1.1 0 1,0 -2.2,0 M72,68 m-1.1,0 a1.1,1.1 0 1,0 2.2,0 a1.1,1.1 0 1,0 -2.2,0 M36,70 m-1.1,0 a1.1,1.1 0 1,0 2.2,0 a1.1,1.1 0 1,0 -2.2,0" />
+    </group>
+</vector>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Depola açılış animasyonu katmanı: kepenk.
+     ic_launcher_foreground.xml ile aynı çizim ve aynı grup dönüşümü; yalnızca ilgili parçalar.
+     Simge değişirse bu katmanlar da ona göre yeniden bölünmeli. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="55"
+        android:scaleX="0.76"
+        android:scaleY="0.76"
+        android:translateY="-1">
+        <!-- Kepenk arkası -->
+<path
+            android:fillColor="#FF0B5FD9"
+            android:pathData="M30,34 H78 V84 H30 Z" />
+        
+        <!-- Kepenk panoları -->
+<path
+            android:fillColor="#FFEAF3FF"
+            android:pathData="M30,36 H78 V40.6 H30 Z M30,42 H78 V46.6 H30 Z M30,48 H78 V52.6 H30 Z M30,54 H78 V58.6 H30 Z M30,60 H78 V64.6 H30 Z M30,66 H78 V70.6 H30 Z M30,72 H78 V76.6 H30 Z" />
+        
+        <!-- Çatının kepenke düşürdüğü gölge -->
+<path
+            android:fillColor="#40001A66"
+            android:pathData="M30,34 H78 V37.4 H30 Z" />
+        
+        <!-- Kolonların kepenke düşürdüğü ince gölge (sol kolon sağına) -->
+<path
+            android:fillColor="#26001A66"
+            android:pathData="M30,34 H31.6 V84 H30 Z" />
+        
+        <!-- Alt ray ve kulp -->
+<path
+            android:fillColor="#FFBFD9FF"
+            android:pathData="M30,78 H78 V84 H30 Z" />
+        
+<path
+            android:fillColor="#FF0B5FD9"
+            android:pathData="M50,80.2 H58 V81.8 H50 Z" />
+
+        
+    </group>
+</vector>

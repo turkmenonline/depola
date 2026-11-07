@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Açılış ekranı zemini: simge zemininin (#3AA8FF → #0A6CF0) ortalaması.
+         Sistem açılış ekranı ve SplashOverlay aynı düz rengi kullanır; geçişte renk atlaması olmasın diye. -->
+    <color name="splash_blue">#FF228AF8</color>
+</resources>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Depola açılış animasyonu katmanı: sprey ok.
+     ic_launcher_foreground.xml ile aynı çizim ve aynı grup dönüşümü; yalnızca ilgili parçalar.
+     Simge değişirse bu katmanlar da ona göre yeniden bölünmeli. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="55"
+        android:scaleX="0.76"
+        android:scaleY="0.76"
+        android:translateY="-1">
+        <!-- Graffiti: hafif eğik sprey ok ve tepsi -->
+<group
+            android:pivotX="54"
+            android:pivotY="62"
+            android:rotation="-5">
+            <!-- Koyu kontur -->
+            <path
+                android:strokeColor="#FF0A3FA8"
+                android:strokeWidth="11"
+                android:strokeLineCap="round"
+                android:strokeLineJoin="round"
+                android:pathData="M54,48 V66 M43.5,58.5 L54,69 L64.5,58.5" />
+            <path
+                android:strokeColor="#FF0A3FA8"
+                android:strokeWidth="10"
+                android:strokeLineCap="round"
+                android:pathData="M42,76 H66" />
+            <!-- Amber boya -->
+            <path
+                android:strokeColor="#FFFFC83D"
+                android:strokeWidth="7"
+                android:strokeLineCap="round"
+                android:strokeLineJoin="round"
+                android:pathData="M54,48 V66 M43.5,58.5 L54,69 L64.5,58.5" />
+            <path
+                android:strokeColor="#FFFFC83D"
+                android:strokeWidth="6"
+                android:strokeLineCap="round"
+                android:pathData="M42,76 H66" />
+        </group>
+
+        
+    </group>
+</vector>

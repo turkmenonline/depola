@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Depola: tamamlandı = düz çatılı depo, kepenk kapalı -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group
+        android:pivotX="12"
+        android:pivotY="12"
+        android:scaleX="1.1"
+        android:scaleY="1.1">
+        <!-- Bina: çatı, duvarlar, zemin -->
+        <path
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="1.6"
+            android:strokeLineJoin="round"
+            android:strokeLineCap="round"
+            android:pathData="M2,5 H22 M3.5,5 V21 M20.5,5 V21 M2,21 H22" />
+        <!-- Kapı boşluğu -->
+        <path
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="1.6"
+            android:strokeLineJoin="round"
+            android:pathData="M6.5,21 V9 H17.5 V21" />
+        <!-- Kapalı kepenk: dört pano -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M6.5,9 H17.5 V10.8 H6.5 Z M6.5,11.8 H17.5 V13.6 H6.5 Z M6.5,14.6 H17.5 V16.4 H6.5 Z M6.5,17.4 H17.5 V19.2 H6.5 Z" />
+    </group>
+</vector>
