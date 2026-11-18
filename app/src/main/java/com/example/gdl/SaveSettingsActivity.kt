@@ -241,7 +241,7 @@ class SaveSettingsActivity : AppCompatActivity() {
                 }
             }
 
-        album = Ui.fieldPlain(c, "İndir").apply {
+        album = Ui.fieldPlain(c, "Depola").apply {
             inputType = InputType.TYPE_CLASS_TEXT
             setText(Store.album(c))
         }

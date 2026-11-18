@@ -241,14 +241,14 @@ object Store {
         AppCompatDelegate.setDefaultNightMode(mode)
     }
 
-    /** Galeri/İndirilenler altındaki klasör adı. Eski varsayılan "GalleryDl" kaydı da yeni varsayılana ("İndir") çevrilir. */
+    /** Galeri/İndirilenler altındaki klasör adı. Eski varsayılanlar ("GalleryDl", "İndir") yeni varsayılana ("Depola") çevrilir. */
     fun album(c: Context): String {
         val v = prefs(c).getString("album", null)?.trim().orEmpty()
-        return if (v.isEmpty() || v == "GalleryDl") "İndir" else v
+        return if (v.isEmpty() || v == "GalleryDl" || v == "İndir") "Depola" else v
     }
 
     fun setAlbum(c: Context, v: String) {
-        val name = v.trim().ifEmpty { "İndir" }
+        val name = v.trim().ifEmpty { "Depola" }
         prefs(c).edit().putString("album", name).apply()
     }
 

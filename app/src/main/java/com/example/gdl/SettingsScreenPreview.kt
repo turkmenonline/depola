@@ -88,7 +88,7 @@ fun SettingsScreenPreview() {
                     Text("Galeri klasörü adı", fontSize = 14.sp, fontWeight = FontWeight.Bold, color = textColor)
                     Spacer(modifier = Modifier.height(8.dp))
                     OutlinedTextField(
-                        value = "İndir",
+                        value = "Depola",
                         onValueChange = {},
                         modifier = Modifier.fillMaxWidth(),
                         shape = RoundedCornerShape(12.dp)
